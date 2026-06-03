@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "imagen": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400",
+    "nombre": "Espresso",
+    "categoria": "Clásico",
+    "precio": 2.5
+  },
+  {
+    "id": 2,
+    "imagen": "https://imgs.search.brave.com/EPDvSgKl0pJBgwRAjlj5EombiwlNKPI9fC0HiPImZLk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjkv/Nzk5LzEyNi9zbWFs/bC9jdXAtb2YtYW1l/cmljYW5vLWJsYWNr/LWNvZmZlZS1pbi1y/ZXN0YXVyYW50LWNh/ZmUtaW4tbWV4aWNv/LWZyZWUtcGhvdG8u/anBn",
+    "nombre": "Americano",
+    "categoria": "Clásico",
+    "precio": 2.8
+  },
+  {
+    "id": 3,
+    "imagen": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400",
+    "nombre": "Cortado",
+    "categoria": "Clásico",
+    "precio": 2.6
+  },
+  {
+    "id": 4,
+    "imagen": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400",
+    "nombre": "Cappuccino",
+    "categoria": "Clásico",
+    "precio": 3.2
+  },
+  {
+    "id": 5,
+    "imagen": "https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?w=400",
+    "nombre": "Latte",
+    "categoria": "Clásico",
+    "precio": 3.5
+  },
+  {
+    "id": 6,
+    "imagen": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400",
+    "nombre": "Macchiato",
+    "categoria": "Clásico",
+    "precio": 2.7
+  },
+  {
+    "id": 7,
+    "imagen": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400",
+    "nombre": "Flat White",
+    "categoria": "Clásico",
+    "precio": 3.4
+  },
+  {
+    "id": 8,
+    "imagen": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+    "nombre": "Café de filtro",
+    "categoria": "Filtrado",
+    "precio": 2.9
+  },
+  {
+    "id": 9,
+    "imagen": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+    "nombre": "Pour Over",
+    "categoria": "Filtrado",
+    "precio": 4.5
+  },
+  {
+    "id": 10,
+    "imagen": "https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=400",
+    "nombre": "Chemex",
+    "categoria": "Filtrado",
+    "precio": 5.0
+  },
+  {
+    "id": 11,
+    "imagen": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400",
+    "nombre": "AeroPress",
+    "categoria": "Filtrado",
+    "precio": 4.0
+  },
+  {
+    "id": 12,
+    "imagen": "https://images.unsplash.com/photo-1589476993333-f55b84301219?w=400",
+    "nombre": "Cold Brew",
+    "categoria": "Filtrado",
+    "precio": 4.5
+  },
+  {
+    "id": 13,
+    "imagen": "https://imgs.search.brave.com/ygQayzEAMPyI9Lb4YmBS41GAFroCnZQBfGcmgX_FH2w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYWZl/c2dyYW5lbGwuZXMv/bW9kdWxlcy9waF9z/aW1wbGVibG9nL2Zl/YXR1cmVkLzcucG5n",
+    "nombre": "Café turco",
+    "categoria": "Filtrado",
+    "precio": 3.2
+  },
+  {
+    "id": 14,
+    "imagen": "https://images.unsplash.com/photo-1587080413959-06b859fb107d?w=400",
+    "nombre": "Single Origin",
+    "categoria": "Especialidad",
+    "precio": 5.5
+  },
+  {
+    "id": 15,
+    "imagen": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+    "nombre": "Sifón / Vacío",
+    "categoria": "Especialidad",
+    "precio": 7.0
+  },
+  {
+    "id": 16,
+    "imagen": "https://imgs.search.brave.com/ym9H3QPv5tU3ctgM1YQhApYKvtrQ9YvBXR8Eo97wDBY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1jZG4udHJpcGFk/dmlzb3IuY29tL21l/ZGlhL3Bob3RvLW8v/MTMvZmEvMTIvYjUv/bml0cm8tY29sZC1i/cmV3LWNvZmZlZS5q/cGc",
+    "nombre": "Nitro Cold Brew",
+    "categoria": "Especialidad",
+    "precio": 6.0
+  },
+  {
+    "id": 17,
+    "imagen": "https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=400",
+    "nombre": "Cascara",
+    "categoria": "Especialidad",
+    "precio": 5.0
+  },
+  {
+    "id": 18,
+    "imagen": "https://images.unsplash.com/photo-1572119865084-43c285814d63?w=400",
+    "nombre": "Café de especialidad natural",
+    "categoria": "Especialidad",
+    "precio": 6.5
+  },
+  {
+    "id": 19,
+    "imagen": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400",
+    "nombre": "Ristretto",
+    "categoria": "Especialidad",
+    "precio": 3.0
+  },
+  {
+    "id": 20,
+    "imagen": "https://imgs.search.brave.com/pyIsp69qUjkYiS2A0F5DhUaqwebW-1dZCbHHFrm6PUA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vcGljanVt/Ym8uY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy9sdW5nby1jYWZl/LWFuZC1nbGFzcy1v/Zi13YXRlci1mcmVl/LXBob3RvLmpwZz93/PTYwMCZxdWFsaXR5/PTgw",
+    "nombre": "Lungo",
+    "categoria": "Especialidad",
+    "precio": 3.1
+  },
+  {
+    "id": 21,
+    "imagen": "https://imgs.search.brave.com/NUUnvL9AEDyB-b4zpk4XEhvllbffeh0yaN5DNn_H6tQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nbGFtb3VyLm14/L3Bob3Rvcy82MTkw/NzQ3ZGE2ZTAzMGQ2/NDgwZjliZWQvbWFz/dGVyL3dfMTYwMCxj/X2xpbWl0LzIyMjE3/OS5qcGc",
+    "nombre": "Café Dalgona",
+    "categoria": "Creativo",
+    "precio": 4.8
+  },
+  {
+    "id": 22,
+    "imagen": "https://images.unsplash.com/photo-1529892485617-25f63cd7b1e9?w=400",
+    "nombre": "Frappuccino",
+    "categoria": "Creativo",
+    "precio": 5.5
+  },
+  {
+    "id": 23,
+    "imagen": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400",
+    "nombre": "Café bombón",
+    "categoria": "Creativo",
+    "precio": 3.2
+  },
+  {
+    "id": 24,
+    "imagen": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400",
+    "nombre": "Affogato",
+    "categoria": "Creativo",
+    "precio": 4.5
+  },
+  {
+    "id": 25,
+    "imagen": "https://imgs.search.brave.com/xjnmjUAC1L3WqDrzJU8D0TYSOUjdfHM2pp8DHNAglvI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDYv/NjEyLzEyMC9zbWFs/bC9hLWN1cC1vZi1p/Y2VkLWNvZmZlZS1v/bi1hLW1hcmJsZS1j/b3VudGVydG9wLXBo/b3RvLmpwZWc",
+    "nombre": "Café con hielo",
+    "categoria": "Creativo",
+    "precio": 3.0
+  }
+]
